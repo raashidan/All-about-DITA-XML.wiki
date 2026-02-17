@@ -1,6 +1,6 @@
 # Why Blockchain and AI Is a Match Made in Heaven
 
-## What is Blockchain
+## What is Blockchain?
 In simple terms Block Chain at its core is a digital notebook that records transactions each page in this notebook is a block and when the page is full it its locked and gets connected to the previous one forming a chain and hence the name is called blockchain. But unlike a regular notebook once something is written it can’t be erased which makes blockchain secure and transparent.
 
 ## Bitcoin Reference
